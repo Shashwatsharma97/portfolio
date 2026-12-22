@@ -129,7 +129,7 @@ export default function Hero() {
           muted
           playsInline
           preload="auto"
-          className="absolute inset-0 h-full w-full origin-center object-cover [filter:brightness(1.2)_contrast(1.03)_saturate(1.08)]"
+          className="absolute inset-0 h-full w-full origin-center object-cover [filter:contrast(1.05)_saturate(1.15)]"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-black/25 via-black/10 to-black/35" />
 
