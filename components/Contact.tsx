@@ -23,7 +23,7 @@ export default function Contact() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.4 }}
           transition={{ duration: 0.7, delay: 0.1 }}
-          className="mt-8 block text-[10vw] font-semibold leading-[0.95] tracking-tight transition hover:text-accent sm:text-6xl md:text-7xl"
+          className="mt-8 inline-block break-all text-2xl font-medium transition hover:text-accent sm:text-3xl"
         >
           {siteConfig.email}
         </motion.a>
